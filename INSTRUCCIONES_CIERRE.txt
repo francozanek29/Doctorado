@@ -1,0 +1,40 @@
+Complemento para Doctorado-main.zip — revisión de cierre
+========================================================
+Aplicar el contenido de este ZIP sobre la raíz del repositorio Doctorado,
+sin borrar los demás archivos.
+
+1. Agregar basic.py y milp_s2.py (listados originales de A2.17 y A2.16
+   de Capitulo_6_FINAL_DOCTORAL_PARA_EVALUACION(1).docx).
+2. Los archivos audit_demand.py, close_calc.py y scale_statistics.py son
+   copias sin cambios de procedure.py, section2-35.py y scale_stastics.py,
+   respectivamente. Una vez incorporados, se pueden retirar los tres
+   nombres anteriores; actualice cualquier mención de esos alias en la tesis.
+3. Los JSON en meta_results/ son copias de los dos JSON ya publicados.
+   Puede retirar los dos archivos meta_resultscal_* de la raíz después de
+   actualizar las referencias de la tesis a meta_results/cal_AG_True.json
+   y meta_results/cal_ABC_True.json.
+4. Los CSV de reconstruccion/ se transcribieron de las tablas A2.2 (F1-F16)
+   y A2.3 (S1) del documento original. No son nuevas observaciones.
+5. Reemplazar experiment.py y figures.py por las copias de este ZIP.
+   Único cambio: resolver entradas en la raíz de este repositorio, en vez
+   del directorio padre. Se conservan las operaciones de cálculo.
+6. Para experiment.py se requiere BaseDatosDoctorado.xlsx en la raíz,
+   obtenido del depósito de datos indicado en la tesis. No incluido.
+   figures.py además requiere Tesis Franco Zanek-Version0.docx (la versión
+   histórica exacta con las tablas originales que audita); colocar una copia
+   local con ese nombre. No es necesario publicar el manuscrito si no se
+   dispone de autorización; documentar este requisito.
+7. Para auditar campañas ya ejecutadas sin repetirlas hacen falta los
+   resultados originales completos (meta_results, scale_results y demás
+   salidas según cada programa); los dos JSON publicados solo incluyen
+   selected, no records. Este ZIP no inventa resultados faltantes.
+8. Dependencias externas identificadas: numpy, scipy, pandas, openpyxl,
+   matplotlib, python-docx. Instalar en un entorno virtual.
+   Versiones observadas en las pruebas: NumPy 2.3.5 y SciPy 1.17.0.
+   Las pruebas parciales no certifican la ejecución de todas las campañas.
+
+Pruebas locales con la corrección aplicada:
+basic.py, milp_s2.py (132 casos impresos), audit_demand.py, close_calc.py,
+scalability.py verify, s5_capital.py monthly, hourly y fuel: salida 0.
+Se comprobaron los resultados S5-D mensuales y horarios contra las cifras
+de la tesis. No se ejecutaron las campañas estocásticas completas.

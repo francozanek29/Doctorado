@@ -1,0 +1,15 @@
+{
+  "selected": {
+    "population": 10,
+    "budget": 3000,
+    "mutation": 0.1,
+    "intensity": 0.2,
+    "tournament": 3,
+    "limit": 10,
+    "pressure": 1,
+    "components": 1,
+    "normalized": false,
+    "diverse": false,
+    "repair_mode": "proportional"
+  }
+}
