@@ -1,0 +1,6 @@
+Paquete de inferencia: 60 expresiones Python, cinco arquitecturas por mes.
+Contiene exclusivamente los modelos adaptados algebraicamente para inferencia.
+No es un archivo de entrenamiento ni acredita una distribución de particiones histórica.
+Los registros originales se conservan por separado en modelo.zip y Modelos_Python_adaptados.zip.
+Uso: importar expression y pasar una lista [día, hora, temperatura, humedad].
+No se modificaron los coeficientes ni las operaciones de los scripts adaptados.
