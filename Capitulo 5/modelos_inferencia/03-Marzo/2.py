@@ -1,5 +1,3 @@
-#!/usr/bin/env python3
-# Reparametrización algebraica posterior. No constituye un nuevo entrenamiento.
 
 from math import tanh
 

@@ -1,0 +1,11 @@
+{
+  "repeticiones_por_modo": 5,
+  "mediana_secuencial_s": 42.59361441600004,
+  "mediana_paralela_s": 27.15005540099992,
+  "mediana_generacion_paralela_s": 26.85599990199989,
+  "mediana_simulacion_paralela_s": 0.2307600300000558,
+  "aceleracion": 1.5688223757521813,
+  "eficiencia_pct": 39.220559393804535,
+  "reduccion_pct": 36.257920880268934,
+  "max_diferencia_GWh": 0.0
+}

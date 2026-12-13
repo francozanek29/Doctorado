@@ -1,0 +1,7 @@
+R 1 segundos 15.72
+R 2 segundos 20.59
+R 3 segundos 2.73
+R 4 segundos 4.48
+R 5 segundos 0.26
+ seed  preparacion_s  verificacion_final_s   total_s  hist_gwh   sim_gwh  rmse_gwh  nrmse_pct  mae_gwh  mape_pct  sesgo_sim_menos_obs_pct  r2_predictivo  pearson  mes_maximo  capital_GWh  capital_sesgo_pct
+ 1951       0.129002               0.00438 43.915421     925.2 935.55383  2.839907   3.683407 2.352677  3.146536                 1.119091       0.791619  0.90096           6   456.138625           4.231916

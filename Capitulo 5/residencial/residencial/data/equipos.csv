@@ -1,0 +1,32 @@
+equipo,kw,tipo,parametro
+tubo fluorescente,0.04,luz,0
+lampara incandescente,0.06,luz,0
+lampara bajo consumo,0.018,luz,0
+computadora portatil,0.055,activo,0
+celular,0.008,activo,0
+computadora escritorio,0.15,activo,0
+impresora,0.04,activo,0
+scanner,0.02,activo,0
+television tubo,0.10,activo,0
+television lcd,0.09,activo,0
+television led,0.06,activo,0
+videojuegos,0.10,activo,0
+cocina electrica,1.80,cocina,0
+microondas,1.10,cocina,0
+lavavajillas,1.20,cocina,0
+pava electrica,1.80,cocina,0
+placa ceramica,1.50,cocina,0
+aire acondicionado,1.20,frio,0
+caloventor,1.50,calor,0
+estufa de cuarzo,1.00,calor,0
+radiador electrico,1.50,calor,0
+ventilador,0.065,ventilador,0
+frigobar,0.085,refrigerador,0.28
+heladera,0.13,refrigerador,0.30
+heladera con freezer,0.16,refrigerador,0.34
+freezer,0.18,refrigerador,0.36
+lavarropas automatico,0.48,lavado,1.00
+lavarropas semiautomatico,0.31,lavado,0.65
+lavasecarropa,0.90,lavado,1.70
+secarropa (centrifugado + calor),1.70,secado,0.85
+centrifugadora,0.25,secado,0.15

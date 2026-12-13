@@ -1,0 +1,2 @@
+{"repeticion": 1, "procesos": 4, "semilla": 1951, "preparacion_s": 0.12780794300002185, "inicio_pool_s": 0.002191462000013189, "generacion_poblacion_s": 13.69093004299998, "simulacion_poblacion_s": 0.04797477799996841, "cierre_s": 0.011114856999995482, "fin_pool_s": 0.003973917999985588, "total_s": 13.888542285000028, "max_diferencia_GWh": 0.0}
+FIN: todas las corridas reproducen la referencia archivada con semilla 1951.

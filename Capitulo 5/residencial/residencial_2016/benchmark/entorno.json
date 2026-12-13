@@ -1,0 +1,12 @@
+{
+  "cpu": "",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "logical": 5,
+  "blas_threads": 1,
+  "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+  "cpu_quota": "400000 100000",
+  "memory_limit_bytes": "4294967296"
+}
