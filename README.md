@@ -189,6 +189,7 @@ python ejecutar_restantes_s1.py calibration
 python ejecutar_restantes_s1.py scaling
 python ejecutar_restantes_s1.py hourly
 python ejecutar_restantes_s1.py risk
+python codigo/s5_verify.py
 ```
 
 Estos comandos ejecutan AG/ABC, contratación, evaluaciones S1–S3, calibración, escalabilidad e incertidumbre. Las configuraciones de referencia proceden de los JSON originales `cal_AG_True.json` y `cal_ABC_True.json`. Los módulos históricos contienen valores iniciales que los controladores reemplazan por los vectores de 2025. No ejecutar esos módulos aisladamente para replicar los resultados publicados.
